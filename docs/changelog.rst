@@ -1,8 +1,10 @@
 What changed
 ============
 
-Unreleased
-----------
+0.0.9
+-----
+
+Requires ``graphed`` 0.0.12 or later.
 
 * ``DaskBackend(client)`` registers graphed's per-worker plugin itself, so a ``SubmitRunner``
   over it, or a tasks-engine join or repartition, runs on a client nothing else set up; it
