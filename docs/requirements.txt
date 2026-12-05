@@ -2,4 +2,4 @@
 # so the rendered API reference matches the version these pages were written against.
 # The [awkward,numpy] extras supply the backends that graphed-executors' autosummary imports at
 # doc-build time.
-graphed[awkward,numpy] @ git+https://github.com/graphed-org/graphed@5abbb2b5e2d3a7d550fd8d6e99b3bf5cf7290ab8
+graphed[awkward,numpy] @ git+https://github.com/graphed-org/graphed@ce94e76eb39d88d3a01d83d0413ecc00b7a8aef4
